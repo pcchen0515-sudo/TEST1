@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>網頁測試</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Microsoft JhengHei", "Hiragino Sans", Arial, sans-serif;
+      background-color: #f7f4ef;
+      color: #3d3a35;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #edeae3;
+      padding: 48px 20px;
+      text-align: center;
+      border-bottom: 1px solid #d6d0c4;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      color: #3d3a35;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      color: #8a8478;
+      letter-spacing: 0.08em;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e0dbd2;
+      border-radius: 4px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    }
+
+    .card h2 {
+      color: #5a7a6a;
+      font-size: 1.05rem;
+      font-weight: 500;
+      margin-bottom: 16px;
+      border-left: 3px solid #a8c4b4;
+      padding-left: 12px;
+      letter-spacing: 0.06em;
+    }
+
+    .card p {
+      line-height: 1.9;
+      color: #5a5650;
+      font-size: 0.95rem;
+    }
+
+    .steps {
+      counter-reset: step;
+      list-style: none;
+      padding: 0;
+    }
+
+    .steps li {
+      counter-increment: step;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 14px;
+      color: #5a5650;
+      line-height: 1.8;
+      font-size: 0.95rem;
+    }
+
+    .steps li::before {
+      content: counter(step);
+      background: #a8c4b4;
+      color: #fff;
+      font-weight: 500;
+      min-width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .tip-box {
+      background: #f4f7f5;
+      border-left: 3px solid #a8c4b4;
+      padding: 14px 18px;
+      margin-top: 12px;
+      color: #5a5650;
+      font-size: 0.92rem;
+      line-height: 1.8;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #f0ede8;
+      color: #7a7268;
+      border: 1px solid #d6d0c4;
+      padding: 4px 12px;
+      border-radius: 2px;
+      font-size: 0.78rem;
+      margin-right: 8px;
+      margin-bottom: 6px;
+      letter-spacing: 0.04em;
+    }
+
+    .badge.green {
+      background: #edf3ef;
+      color: #5a7a6a;
+      border: 1px solid #a8c4b4;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px;
+      color: #b0a898;
+      border-top: 1px solid #e0dbd2;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>網頁測試</h1>
+    <p>Claude AI 使用指南</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>什麼是 Claude？</h2>
+      <p>
+        Claude 是由 Anthropic 開發的 AI 助理，能夠幫助你撰寫文章、解答問題、撰寫程式碼、分析資料，以及進行各種創意或邏輯任務。Claude 設計上強調安全性與有用性。
+      </p>
+      <div style="margin-top: 14px;">
+        <span class="badge">對話式 AI</span>
+        <span class="badge green">安全設計</span>
+        <span class="badge">多語言支援</span>
+        <span class="badge green">程式輔助</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>如何開始使用 Claude</h2>
+      <ol class="steps">
+        <li>前往 <strong>claude.ai</strong> 或使用 Claude Code CLI 工具開啟 Claude。</li>
+        <li>建立帳號或登入，選擇適合的方案（免費或付費）。</li>
+        <li>在對話框中輸入你的問題或指令，按下送出。</li>
+        <li>閱讀 Claude 的回覆，並視需要繼續追問或調整。</li>
+        <li>利用上傳功能提供文件、圖片，讓 Claude 協助分析。</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>實用技巧</h2>
+      <p>以下幾個方法可以讓 Claude 的回答更精準：</p>
+      <div class="tip-box">
+        提供清楚的背景資訊，例如：「我是初學者，請用簡單方式說明…」
+      </div>
+      <div class="tip-box">
+        指定格式，例如：「請用條列式整理重點」或「請寫成表格」
+      </div>
+      <div class="tip-box">
+        對於程式問題，貼上你的程式碼並說明預期結果與實際錯誤訊息。
+      </div>
+      <div class="tip-box">
+        若回覆不夠完整，可以直接說：「請繼續」或「請提供更多細節」
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Claude 可以幫你做什麼？</h2>
+      <p>常見用途包括：</p>
+      <div style="margin-top: 14px;">
+        <span class="badge green">撰寫與編輯文章</span>
+        <span class="badge">程式碼除錯</span>
+        <span class="badge green">資料分析</span>
+        <span class="badge">翻譯</span>
+        <span class="badge green">腦力激盪</span>
+        <span class="badge">學習輔助</span>
+        <span class="badge green">摘要整理</span>
+        <span class="badge">角色扮演創作</span>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    網頁測試 &nbsp;|&nbsp; 由 Claude AI 提供說明 &nbsp;|&nbsp; Anthropic &copy; 2026
+  </footer>
+
+</body>
+</html>
